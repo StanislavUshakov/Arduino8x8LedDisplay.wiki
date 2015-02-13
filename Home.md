@@ -18,3 +18,6 @@ This is a program that can print user entered strings on 8x8 LED display.
 
 ![Screenshot](https://github.com/StanislavUshakov/Arduino8x8LedDisplay/blob/master/Images/Screenshot.png)
 
+### Video
+[Video](https://www.youtube.com/watch?v=VPQaBLXebVk)
+
